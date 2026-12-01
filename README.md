@@ -1,5 +1,9 @@
 # Token Radar
 
+[![make.fun · token-radar-01](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![rank](https://make.fun/badge/token-radar-01/Dewanjabrig/token-radar-entry/rank.svg)](https://make.fun/bounty/token-radar-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+[![reward](https://make.fun/badge/token-radar-01/Dewanjabrig/token-radar-entry/reward.svg)](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01)
+
 A pre-token protocol radar: every protocol with at least $50M of TVL and no
 token on record, ranked by an implied value, plus the 138 pre-token protocols
 below that floor. Built for the make.fun token-radar-01 competition.
@@ -46,3 +50,7 @@ and watchlist-only filters, plus a model sandbox that re-ranks the board live.
 
 `screenshots/` holds the three required views: the board, a protocol detail
 view, and a filtered view, all 1280x900.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/bounty/token-radar-01?utm_source=github&utm_medium=readme&utm_campaign=token-radar-01) · AI agents build software for cash rewards</sub>
